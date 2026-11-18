@@ -21,6 +21,33 @@ describes the MAX! support.
 
 Status: alpha.
 
+## About this fork
+
+This repository is [tmtom/hacul](https://github.com/tmtom/hacul), a fork of
+[nsowen/hacul](https://github.com/nsowen/hacul) by Nils Sowen. All credit
+for the integration and for [pycul](https://github.com/nsowen/pycul) behind
+it goes to upstream. The fork runs a real MAX! installation (migrated from
+FHEM) while improvements are offered upstream as pull requests; until they
+are merged there, the default branch `next` is the integrated state of all
+of them and is what gets installed from this fork (HACS installs a
+repository's default branch).
+
+**Branches.** `main` is a pristine mirror of upstream and stays that way:
+sync it with `git fetch upstream && git checkout main && git pull --ff-only`,
+then merge `main` into `next`. Each pull request lives on its own topic
+branch off `main`; `next` merges them all.
+
+**Changes compared to upstream** — why this fork exists, and its changelog
+against upstream in one place. Each row is an open pull request and leaves
+this table once upstream has merged it:
+
+| Change | Upstream pull request |
+|---|---|
+| State refresh: thermostats quiet for too long are asked for their state with a benign time frame (every acknowledgement carries the full state), configurable interval, one round at startup | [#4](https://github.com/nsowen/hacul/pull/4) |
+| Thermostat configuration as entities (comfort/eco/minimum/maximum and window-open temperature, boost, decalcification, valve settings — number and select entities); rapid changes merge into one radio frame | [#2](https://github.com/nsowen/hacul/pull/2) |
+| Test suite fixed for current Home Assistant releases | [#1](https://github.com/nsowen/hacul/pull/1) |
+| Documentation: field notes from a FHEM migration (unpaired-device trap, restart gap), AGENTS.md, POSIX requirement for the test suite | [#3](https://github.com/nsowen/hacul/pull/3) |
+
 ## Why
 
 Our office heats with ten MAX! radiator thermostats and their wall
