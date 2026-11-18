@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640">
+  <!-- GitHub social preview: CUL logo inside 1280x640, 40px safe border, light background.
+       Content scaled so the mark fills the 560px content height (scale 560/335). -->
+  <rect x="0" y="0" width="1280" height="640" fill="#FFFFFF"/>
+  <g transform="translate(212, -108.77) scale(1.6716)">
+    <g fill="none" stroke="#2E9BD6" stroke-width="22" stroke-linecap="round">
+      <path d="M 212.7 209 A 50 50 0 0 1 299.3 209"/>
+      <path d="M 176.3 188 A 92 92 0 0 1 335.7 188"/>
+      <path d="M 139.9 167 A 134 134 0 0 1 372.1 167"/>
+    </g>
+    <g fill="none" stroke="#5C7D9E" stroke-width="22" stroke-linecap="round">
+      <line x1="256" y1="302" x2="256" y2="234"/>
+      <line x1="216" y1="304" x2="296" y2="304"/>
+    </g>
+    <text x="256" y="424" text-anchor="middle"
+          font-family="Segoe UI, Arial, Helvetica, sans-serif"
+          font-size="112" font-weight="700" letter-spacing="10"
+          fill="#5C7D9E">CUL</text>
+  </g>
+</svg>
