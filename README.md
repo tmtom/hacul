@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="logo.png" alt="CUL for Home Assistant" width="160">
+</p>
+
 # CUL for Home Assistant
 
 A Home Assistant integration for busware CUL sticks (and nanoCUL, CUNO, CUN)
@@ -378,5 +382,9 @@ python3.13 -m venv .venv
 GNU General Public License v2.0 or later, see [LICENSE](LICENSE). The MAX!
 protocol knowledge comes from FHEM (`10_MAX.pm`, `14_CUL_MAX.pm` by Matthias
 Gehre and Wzut) and culfw; see pycul's NOTICE file.
+
+The CUL hardware concept is by [busware.de](https://www.busware.de)
+(Ingenieurbüro Tostmann); the nanoCUL is the open DIY clone that came out of
+the FHEM community; the [culfw](http://culfw.de) firmware is by Rudolf Koenig.
 
 Author: Nils Sowen <n.sowen@2scale.net>

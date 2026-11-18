@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- CUL: antenna + CUL, transparent, two mid-tone inks (legible on light AND dark).
+       Compact proportions for use without a tile: short mast, pieces close together. -->
+  <g fill="none" stroke="#2E9BD6" stroke-width="22" stroke-linecap="round">
+    <path d="M 212.7 209 A 50 50 0 0 1 299.3 209"/>
+    <path d="M 176.3 188 A 92 92 0 0 1 335.7 188"/>
+    <path d="M 139.9 167 A 134 134 0 0 1 372.1 167"/>
+  </g>
+  <g fill="none" stroke="#5C7D9E" stroke-width="22" stroke-linecap="round">
+    <line x1="256" y1="302" x2="256" y2="234"/>
+    <line x1="216" y1="304" x2="296" y2="304"/>
+  </g>
+  <text x="256" y="424" text-anchor="middle"
+        font-family="Segoe UI, Arial, Helvetica, sans-serif"
+        font-size="112" font-weight="700" letter-spacing="10"
+        fill="#5C7D9E">CUL</text>
+</svg>
